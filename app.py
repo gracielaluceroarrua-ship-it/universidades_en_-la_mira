@@ -281,7 +281,7 @@ elif st.session_state.paso == "cierre_participacion":
         "¿Qué te llevás de este recorrido?",
         [
             "Compartir datos verificados y reflexiones en los grupos de mi cursada para evitar recortes o noticias falsas.",
-            "Participar en asambleas, clases públicas o debates de mi facultad sobre becas, presupuesto y cursada.",
+            "Participar en asambleas, clases públicas o debates de mi universidad sobre becas, presupuesto y cursada.",
             "Revisar las fuentes normativas y presupuestarias (Ley 27.795, informes de la AGN, presupuesto universitario)."
         ]
     )
