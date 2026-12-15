@@ -139,7 +139,7 @@ elif st.session_state.paso == "rama_a_2":
     st.progress(65, text="Paso 3 de 5: ¿Por qué en diciembre?")
     st.header("La pregunta del pasillo: ¿Por qué en diciembre?")
     st.write(
-        "Un compañero se acerca molesto con su libreta: *'Todo bien con el reclamo, pero ¿por qué suspenden "
+        "Un compañero se acerca molesto y dice: *'Todo bien con el reclamo, pero ¿por qué suspenden "
         "mesas justo en diciembre cuando venimos a rendir finales?'*"
     )
     st.write("**¿Qué le respondés?**")
