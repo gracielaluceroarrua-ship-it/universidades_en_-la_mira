@@ -72,7 +72,7 @@ if st.session_state.paso == "portada":
 # ---------------------------------------------------------
 elif st.session_state.paso == "pregunta_inicial":
     st.progress(15, text="Paso 1 de 6: Antes de empezar")
-    st.header("Antes de empezar, queremos compartirles algo importante.")
+    st.header("Mientras esperás, queremos compartirte algo importante.")
     st.write(
         "Hoy estamos acá, rindiendo este examen en el contexto de un paro universitario en respuesta "
         "a la indiferencia del gobierno nacional frente al cumplimiento de la Ley de Financiamiento Universitario. "
