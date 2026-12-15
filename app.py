@@ -166,4 +166,131 @@ elif st.session_state.paso == "rama_a_2_contraste":
     st.info("⚖️ Contraste entre el discurso oficial y la realidad universitaria")
     st.markdown("""
     * **Sobre el "perjuicio a los estudiantes":** Nadie niega que una mesa suspendida genera incertidumbre o demoras. Sin embargo, el daño estructural ocurre cuando el ajuste expulsa docentes, recorta becas, afecta el comedor, el mantenimiento o los insumos y dificulta que compañeros puedan sostener sus estudios. Además, en diciembre ya terminó el cursado regular; en muchos casos se trata de instancias de acreditación con acatamiento desigual según cátedras y facultades, o equipos que deciden tomar el examen igual mientras visibilizan el conflicto antes de empezar.
-    * **Sobre la "culpa sindical" y el "equilibrio fiscal":** Reducir el
+    * **Sobre la "culpa sindical" y el "equilibrio fiscal":** Reducir el reclamo a un capricho gremial ignora el malestar de docentes y nodocentes de base (muchos no afiliados o que debaten internamente), la caída salarial superior al 34% entre noviembre de 2023 y 2026 (según CEPA) y el incumplimiento de una ley sancionada por el Congreso. Y el argumento de que todo aumento rompe el equilibrio fiscal omite que el costo de la Ley 27.795 era de apenas **0,14% a 0,23% del PBI**.
+    """)
+    if st.button("Ver datos de salarios y avanzar ➡️", type="primary"):
+        ir_a("datos_salarios")
+
+# ---------------------------------------------------------
+# RAMA B: PARA QUIENES RESPONDEN "NO"
+# ---------------------------------------------------------
+elif st.session_state.paso == "rama_b_1":
+    st.progress(30, text="Paso 2 de 6: Reconstruyendo el conflicto")
+    st.header("Rama B: Qué pasó mientras estabas estudiando")
+    st.write(
+        "No sabías que había paro, pero al llegar te encontrás con que hoy no se toma tu mesa o que "
+        "el equipo docente abre la instancia recordando el contexto de paro y desfinanciamiento. "
+        "**¿Qué te gustaría entender primero?**"
+    )
+    
+    if st.button("B1. Por qué sigue el conflicto si los rectores ya negociaron un acuerdo por $9,7 billones."):
+        ir_a("rama_b_1_b1")
+    if st.button("B2. Qué tiene que ver el salario del personal con la calidad de mi formación y las prestaciones de la facultad."):
+        ir_a("datos_salarios")
+    if st.button("B3. Qué hay de cierto en que 'no hay plata' y que 'las universidades no se dejan auditar'."):
+        ir_a("bloque_auditorias")
+
+elif st.session_state.paso == "rama_b_1_b1":
+    st.progress(45, text="Paso 3 de 6: El acuerdo de los rectores")
+    st.info("📄 Lo que dice y lo que deja afuera el acuerdo")
+    st.write(
+        "El Consejo Interuniversitario Nacional (CIN) anunció un entendimiento con sectores del Senado por unos "
+        "**$9,7 billones** para 2027 (presupuesto directo y prórroga de exenciones de aportes patronales), "
+        "pero **no resuelve el conflicto**:"
+    )
+    st.markdown("""
+    * Queda por debajo de los **$10 a $11 billones** calculados como piso necesario para cumplir la Ley de Financiamiento.
+    * Proyecta una recomposición desde enero de 2027 (alrededor del 31%-34% hacia adelante), pero **no compensa los ~12 sueldos perdidos** entre 2024 y 2026.
+    * **Deja afuera el aumento de becas estudiantiles** y no revierte el desplome de **Ciencia y Tecnología** (que bajó al **0,18% del PBI** frente al **0,30% de 2023**).
+    * Depende de su sanción definitiva y de que el Ejecutivo no vete puntos clave.
+    """)
+    if st.button("Continuar: Salarios, prestaciones y calidad educativa ➡️", type="primary"):
+        ir_a("datos_salarios")
+
+# ---------------------------------------------------------
+# BLOQUE DE SALARIOS Y CALIDAD EDUCATIVA
+# ---------------------------------------------------------
+elif st.session_state.paso == "datos_salarios":
+    st.progress(65, text="Paso 4 de 6: Salarios, prestaciones y calidad")
+    st.header("🎓 ¿Por qué la calidad educativa está atada a los salarios y al presupuesto?")
+    st.write(
+        "Gremios docentes y nodocentes como **CONADU, FEDUN y FATUN**, junto con informes técnicos como los "
+        "del **CEPA**, vienen advirtiendo sobre el deterioro del sistema universitario:"
+    )
+    st.markdown("""
+    * **Caída del salario real y pobreza:** Entre noviembre de 2023 y 2026 el salario real cayó más de un **34%**. Gran parte de los cargos docentes (especialmente auxiliares y dedicaciones simples o semi-exclusivas) y del personal nodocente perciben haberes por debajo de la línea de pobreza e incluso de indigencia.
+    * **Dedicación simple y pluriempleo:** Cerca del **70%** de los docentes tienen **dedicación simple** (10 horas semanales), con básicos que rondaron los **$200.000 a $300.000** mensuales en 2026; incluso cargos semi-exclusivos perdieron alrededor de la mitad de su poder adquisitivo en la última década. Muchos docentes ponen plata de su bolsillo para viajar a tomar examen o sostener cursadas y deben buscar dos o tres trabajos afuera.
+    * **Impacto en la calidad y la vida cotidiana:** Menos horas de consulta, menos actualización de programas, menos dirección de tesis, fuga de docentes e investigadores hacia el sector privado o el exterior, y afectación de los equipos nodocentes que sostienen el **SIU Guaraní**, bibliotecas, laboratorios y títulos. A eso se suma el impacto en **becas, comedor, mantenimiento edilicio, comodidades y compra de insumos**.
+    """)
+    if st.button("Ir al bloque clave sobre Auditorías y desinformación ➡️", type="primary"):
+        ir_a("bloque_auditorias")
+
+# ---------------------------------------------------------
+# BLOQUE TRANSVERSAL: AUDITORÍAS Y DESINFORMACIÓN
+# ---------------------------------------------------------
+elif st.session_state.paso == "bloque_auditorias":
+    st.progress(80, text="Paso 5 de 6: Auditorías y desinformación")
+    st.header("🔍 El dato clave: Auditorías, AGN y redes sociales")
+    
+    st.markdown("""
+    <div class="destacado">
+    <strong>Ahí donde reina el desconocimiento, reinan también la desinformación y la manipulación.</strong>
+    </div>
+    """, unsafe_allow_html=True)
+    
+    st.markdown("""
+    1. **La auditoría está fijada por ley:** El control externo de las universidades nacionales está establecido por ley.
+    2. **La realiza la AGN (un organismo del Estado):** Es la **Auditoría General de la Nación** —organismo estatal de control externo que asiste al Congreso— quien realiza auditorías y publica informes (por ejemplo, sobre la UBA y la UNC, además de rendiciones mensuales ante la Subsecretaría de Políticas Universitarias).
+    3. **La contradicción del discurso oficial:** Repetir que las universidades "no se dejan auditar" carece de sustento y es contradictorio para el propio Gobierno, que intenta desviar la atención —discutiendo la intervención de la **SIGEN**, dependiente del Ejecutivo, frente a la autonomía universitaria constitucional— aprovechando el desconocimiento general sobre cómo funcionan estos controles.
+    """)
+    
+    st.markdown("""
+    <div class="reflexion">
+    <strong>Cuidado con los recortes en redes:</strong> Muchas publicaciones en redes no solo difunden información recortada o falsa, sino que alimentan reacciones rápidas por encima del debate y la reflexión, herramientas claves para entender lo que pasa.
+    </div>
+    """, unsafe_allow_html=True)
+    
+    with st.expander("📚 Ver fuentes y marco normativo para chequear"):
+        st.markdown("""
+        * **Constitución Nacional (Art. 75, inc. 19):** Autonomía y autarquía universitaria.
+        * **Ley 24.156 (Arts. 116-118) y Ley 24.521 (Art. 59 bis):** Control externo a cargo de la **AGN**.
+        * **Informes públicos de la AGN (`agn.gob.ar`)** y análisis de la **OPC** y **CEPA**.
+        * **Ley 27.795 de Financiamiento Universitario:** Sancionada, vetada, insistida por el Congreso en 2025 y luego suspendida por decreto presidencial.
+        """)
+    
+    if st.button("Avanzar al cierre: ¿Por qué involucrarse? ➡️", type="primary"):
+        ir_a("cierre_participacion")
+
+# ---------------------------------------------------------
+# 6. CIERRE: POR QUÉ INVOLUCRARSE COMO ESTUDIANTE
+# ---------------------------------------------------------
+elif st.session_state.paso == "cierre_participacion":
+    st.progress(100, text="Paso 6 de 6: La salida al patio")
+    st.header("🎓 La puerta se abre: ¿Por qué es fundamental que te involucres?")
+    
+    st.markdown("""
+    * **No es política partidaria, es un derecho y un bien común:** Defender la universidad pública y su presupuesto no es hacer política partidaria: es hablar de cómo decidimos vivir juntos, qué sostenemos y qué dice nuestra ley (que reconoce la educación superior como un **derecho humano universal** que el Estado debe garantizar).
+    * **A la universidad pública la pagamos entre todos:** Es un bien común y un derecho del pueblo que se cuida, se aporta y se defiende. La deuda con la educación que recibimos se honra defendiendo que otros también puedan acceder a ella.
+    * **Quién es el responsable y por qué callar no es neutral:** No son los trabajadores de la universidad quienes atentan contra los derechos de los estudiantes cuando hacen paro o hablan de las condiciones que afectan el funcionamiento universitario, sino el **Estado** (a través del gobierno de turno) quien debe garantizar un sistema sustentable y de calidad. Callar o hacer como si nada ocurriera no es neutral: es elegir qué se dice y qué se calla.
+    * **Tu rol como estudiante:** Informarte en fuentes confiables, frenar información recortada o falsa en redes y grupos, debatir con respeto y participar en asambleas, clases públicas o espacios de tu facultad. (Como ocurrió cuando el decano de FAMAF-UNC defendió la postura de las universidades en un acto de colación, o cuando un equipo docente abre una mesa de examen compartiendo estas palabras antes de empezar).
+    """)
+    
+    st.divider()
+    st.subheader("Antes de irte, elegí tu próximo paso:")
+    accion = st.radio(
+        "¿Qué te llevás de este recorrido?",
+        [
+            "Compartir datos verificados y reflexiones en los grupos de mi cursada para evitar recortes o noticias falsas.",
+            "Participar en asambleas, clases públicas o debates de mi facultad sobre becas, presupuesto y cursada.",
+            "Revisar las fuentes normativas y presupuestarias (Ley 27.795, informes de la AGN, presupuesto universitario)."
+        ]
+    )
+    
+    if st.button("✅ Confirmar y finalizar recorrido", type="primary"):
+        st.balloons()
+        st.success(f"¡Gracias por participar! Elegiste: *{accion}*")
+        
+    st.write("")
+    if st.button("🔄 Volver a empezar el juego"):
+        st.session_state.mitos_vistos = []
+        ir_a("portada")
