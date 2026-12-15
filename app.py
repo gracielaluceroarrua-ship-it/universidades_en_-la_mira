@@ -72,12 +72,10 @@ if st.session_state.paso == "portada":
 # ---------------------------------------------------------
 elif st.session_state.paso == "pregunta_inicial":
     st.progress(15, text="Paso 1 de 6: Antes de empezar")
-    st.header("Mientras esperás, queremos compartirte algo importante.")
+    st.header("Antes de empezar, queremos compartirles algo importante.")
     st.write(
-        "Hoy estamos acá, rindiendo este examen en el contexto de un paro universitario en respuesta "
-        "a la indiferencia del gobierno nacional frente al cumplimiento de la Ley de Financiamiento Universitario. "
-        "Nosotras decidimos tomar el examen a pesar de eso, pero interrumpir esta instancia "
-        "(aunque sea brevemente) porque no podemos quedarnos calladas."
+        "Esta mesa de examen se desarrolla en el marco de un paro universitario por el incumplimiento de la Ley de Financiamiento Universitario. "
+        "Decidimos tomar el examen igual, pero hacer una breve pausa para reflexionar sobre lo que está pasando porque guardar silencio no es una opción."
     )
     
     st.subheader("¿Sabías que estamos en medio de un paro universitario?")
@@ -120,7 +118,6 @@ elif st.session_state.paso == "rama_a_1_feedback_a1":
     1. **Queda por debajo del piso calculado:** El monto está por debajo de los **$10 a $11 billones** que el propio sistema había estimado como piso necesario para cumplir integralmente la Ley de Financiamiento Universitario.
     2. **No devuelve lo perdido:** Proyecta una recomposición hacia adelante (desde enero de 2027, estimada en torno al 31%-34% para empatar pérdida reciente), pero **no compensa los ~12 sueldos perdidos** acumulados entre 2024 y 2026.
     3. **Deja afuera pilares clave:** No incluye el aumento de **becas estudiantiles** ni revierte la caída en **Ciencia y Tecnología** (que bajó al **0,18% del PBI** frente al **0,30% de 2023**).
-    4. **Riesgo político:** Depende de su sanción definitiva en el Senado sin cambios y bajo la advertencia previa del Ejecutivo de vetar artículos si se altera su esquema fiscal.
     """)
     if st.button("Continuar al siguiente paso ➡️", type="primary"):
         ir_a("rama_a_2")
@@ -150,22 +147,23 @@ elif st.session_state.paso == "rama_a_1_feedback_a3":
         ir_a("bloque_auditorias")
 
 elif st.session_state.paso == "rama_a_2":
-    st.progress(60, text="Paso 4 de 6: Diciembre, mesas y postura oficial")
-    st.header("La pregunta del pasillo: ¿Por qué en diciembre y qué dice el Gobierno?")
+    st.progress(60, text="Paso 4 de 6: Diciembre, mesas y debate público")
+    st.header("La pregunta del pasillo: ¿Por qué en diciembre y qué se dice en el debate público?")
     st.write(
-        "Un compañero pregunta por qué se suspenden mesas o se hace paro en diciembre. A la vez, en los medios "
-        "funcionarios como el subsecretario de Políticas Universitarias, Alejandro Álvarez, sostienen que las medidas "
-        "perjudican a los estudiantes, responden a intereses sindicales o corporativos y chocan con el equilibrio fiscal."
+        "Te preguntarás por qué hacer un paro en diciembre o por qué suspender mesas de examen. "
+        "La verdad, es difícil entenderlo de entrada, y es natural tender a coincidir con quienes "
+        "sostienen que estas medidas perjudican a los estudiantes, responden a intereses sindicales "
+        "o corporativos y chocan con el equilibrio fiscal."
     )
-    st.write("**¿Cómo contrastás ese planteo?**")
+    st.write("**Te proponemos poner en pausa esa primera impresión y revisar ese planteo a la luz de otros datos:**")
     
-    if st.button("1. Analizar el sentido de la medida en diciembre y el contraste con el discurso oficial"):
+    if st.button("1. Analizar el sentido de la medida en diciembre y el contraste con esos argumentos"):
         ir_a("rama_a_2_contraste")
     if st.button("2. Ver los datos de salarios y gremios (CONADU, FEDUN, FATUN y CEPA)"):
         ir_a("datos_salarios")
 
 elif st.session_state.paso == "rama_a_2_contraste":
-    st.info("⚖️ Contraste entre el discurso oficial y la realidad universitaria")
+    st.info("⚖️ Contraste entre esos argumentos y la realidad universitaria")
     st.markdown("""
     * **Sobre el "perjuicio a los estudiantes":** Nadie niega que una mesa suspendida genera incertidumbre o demoras. Sin embargo, el daño estructural ocurre cuando el ajuste expulsa docentes, recorta becas, afecta el comedor, el mantenimiento o los insumos y dificulta que compañeros puedan sostener sus estudios. Además, en diciembre ya terminó el cursado regular; en muchos casos se trata de instancias de acreditación con acatamiento desigual según cátedras y facultades, o equipos que deciden tomar el examen igual mientras visibilizan el conflicto antes de empezar.
     * **Sobre la "culpa sindical" y el "equilibrio fiscal":** Reducir el reclamo a un capricho gremial ignora el malestar de docentes y nodocentes de base (muchos no afiliados o que debaten internamente), la caída salarial superior al 34% entre noviembre de 2023 y 2026 (según CEPA) y el incumplimiento de una ley sancionada por el Congreso. Y el argumento de que todo aumento rompe el equilibrio fiscal omite que el costo de la Ley 27.795 era de apenas **0,14% a 0,23% del PBI**.
@@ -274,7 +272,7 @@ elif st.session_state.paso == "cierre_participacion":
     * **No es política partidaria, es un derecho y un bien común:** Defender la universidad pública y su presupuesto no es hacer política partidaria: es hablar de cómo decidimos vivir juntos, qué sostenemos y qué dice nuestra ley (que reconoce la educación superior como un **derecho humano universal** que el Estado debe garantizar).
     * **A la universidad pública la pagamos entre todos:** Es un bien común y un derecho del pueblo que se cuida, se aporta y se defiende. La deuda con la educación que recibimos se honra defendiendo que otros también puedan acceder a ella.
     * **Quién es el responsable y por qué callar no es neutral:** No son los trabajadores de la universidad quienes atentan contra los derechos de los estudiantes cuando hacen paro o hablan de las condiciones que afectan el funcionamiento universitario, sino el **Estado** (a través del gobierno de turno) quien debe garantizar un sistema sustentable y de calidad. Callar o hacer como si nada ocurriera no es neutral: es elegir qué se dice y qué se calla.
-    * **Tu rol como estudiante:** Informarte en fuentes confiables, frenar información recortada o falsa en redes y grupos, debatir con respeto y participar en asambleas, clases públicas o espacios de tu facultad. (Como ocurrió cuando el decano de FAMAF-UNC defendió la postura de las universidades en un acto de colación, o cuando un equipo docente abre una mesa de examen compartiendo estas palabras antes de empezar).
+    * **Tu rol como estudiante:** Informarte en fuentes confiables, frenar información recortada o falsa en redes y grupos, debatir con respeto y participar en asambleas, clases públicas o espacios de tu facultad (como cuando un equipo docente abre una mesa de examen compartiendo estas palabras antes de empezar).
     """)
     
     st.divider()
