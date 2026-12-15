@@ -2,7 +2,7 @@ import streamlit as st
 
 # Configuración de la página
 st.set_page_config(
-    page_title="Mientras esperás tu nota...",
+    page_title="Claves para pensar el conflicto de las universidades nacionales",
     page_icon="🎓",
     layout="centered"
 )
@@ -46,17 +46,16 @@ st.markdown("""
 # ---------------------------------------------------------
 if st.session_state.paso == "portada":
     st.title("🎓 Mientras esperás tu nota...")
-    st.subheader("Un recorrido rápido en el pasillo antes de que llamen por orden alfabético.")
+    st.subheader("¿Cuánto sabés de lo que está pasando en las universidades nacionales?")
     
     st.write(
-        "Tenés la libreta en la mano, repasaste los últimos apuntes y faltan unos minutos "
-        "para pasar a la instancia oral. Aprovechá este rato para abrir unas puertas y poner "
-        "a prueba lo que creés saber sobre lo que está pasando hoy en tu facultad."
+        "Venís preparando la materia hace semanas, repasaste todo, asististe a consulta, completaste trabajos prácticos. Ya rendiste el escrito y te faltan unos minutos para pasar al examen oral. O tal vez sólo estás esperando tu nota."
+        "Pone a prueba lo que creés saber sobre lo que está pasando hoy en tu facultad."
     )
     
     st.info("⏱️ Duración estimada: 3 a 4 minutos. Elegí tu propio camino.")
     
-    if st.button("🚪 Entrar al pasillo", type="primary"):
+    if st.button("🚪 Entrar al desafío", type="primary"):
         ir_a("pregunta_inicial")
 
 # ---------------------------------------------------------
