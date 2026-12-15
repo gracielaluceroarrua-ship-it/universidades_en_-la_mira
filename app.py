@@ -50,7 +50,7 @@ if st.session_state.paso == "portada":
     
     st.write(
         "Venís preparando la materia hace semanas, repasaste todo, asististe a consulta, completaste trabajos prácticos. Ya rendiste el escrito y te faltan unos minutos para pasar al examen oral. O tal vez sólo estás esperando tu nota."
-        "Pone a prueba lo que creés saber sobre lo que está pasando hoy en tu facultad."
+        "Pone a prueba lo que creés saber sobre lo que está pasando hoy en tu universidad."
     )
     
     st.info("⏱️ Duración estimada: 3 a 4 minutos. Elegí tu propio camino.")
