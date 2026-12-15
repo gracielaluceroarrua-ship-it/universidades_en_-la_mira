@@ -53,28 +53,31 @@ st.markdown("""
 # ---------------------------------------------------------
 if st.session_state.paso == "portada":
     st.title("🎓 Mientras esperás tu nota...")
-    st.subheader("¿Qué está pasando en las universidades nacionales?.")
+    st.subheader("¿Qué está pasando en las universidades nacionales?")
     
     st.write(
-        "Te preparaste durante semanas, asististe a consultas, completaste trabajos prácticos, repasaste todo. Ya rendiste y faltan unos minutos "
-        "para pasar a la instancia oral o esperar que corrijan tu examen. Aprovechá este rato "
-        "para pensar sobre lo que circula en redes y pasillos acerca del conflicto universitario con datos y reflexiones."
+        "Te preparaste durante semanas, asististe a consultas, completaste trabajos prácticos, repasaste todo. "
+        "Ya rendiste y faltan unos minutos para pasar a la instancia oral o esperar que corrijan tu examen. "
+        "Aprovechá este rato para pensar sobre lo que circula en redes y pasillos acerca del conflicto universitario "
+        "con datos y reflexiones."
     )
     
     st.info("⏱️ Duración estimada: 4 a 5 minutos. Elegí tu propio camino.")
     
-    if st.button("🚪 Entrar al desafío", type="primary"):
+    if st.button("🚪 Entrar al pasillo", type="primary"):
         ir_a("pregunta_inicial")
 
 # ---------------------------------------------------------
 # 1. PUERTA DISPARADORA: ¿SÍ O NO?
 # ---------------------------------------------------------
 elif st.session_state.paso == "pregunta_inicial":
-    st.progress(15, text="Paso 1 de 6: La puerta del aula")
-    st.header("En el aula o en el pasillo...")
+    st.progress(15, text="Paso 1 de 6: Antes de empezar")
+    st.header("Antes de empezar, queremos compartirles algo importante.")
     st.write(
-        "Hoy estamos acá, rindiendo este examen en el contexto de un paro universitario en respuesta a la indiferencia del gobierno nacional frente al cumplimiento de la Ley de Financiamiento Universitario.
-Nosotras decidimos tomar el examen a pesar de eso, pero interrumpir esta instancia (aunque sea brevemente) porque no podemos quedarnos calladas."
+        "Hoy estamos acá, rindiendo este examen en el contexto de un paro universitario en respuesta "
+        "a la indiferencia del gobierno nacional frente al cumplimiento de la Ley de Financiamiento Universitario. "
+        "Nosotras decidimos tomar el examen a pesar de eso, pero interrumpir esta instancia "
+        "(aunque sea brevemente) porque no podemos quedarnos calladas."
     )
     
     st.subheader("¿Sabías que estamos en medio de un paro universitario?")
