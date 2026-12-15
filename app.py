@@ -53,17 +53,17 @@ st.markdown("""
 # ---------------------------------------------------------
 if st.session_state.paso == "portada":
     st.title("🎓 Mientras esperás tu nota...")
-    st.subheader("Un recorrido rápido en el pasillo antes de que llamen por orden alfabético.")
+    st.subheader("¿Qué está pasando en las universidades nacionales?.")
     
     st.write(
-        "Tenés la libreta en la mano, repasaste los últimos apuntes y faltan unos minutos "
-        "para pasar a la instancia oral o esperar que corrijan tu parcial. Aprovechá este rato "
-        "para abrir unas puertas y contrastar lo que circula en redes y pasillos con datos y reflexiones."
+        "Te preparaste durante semanas, asististe a consultas, completaste trabajos prácticos, repasaste todo. Ya rendiste y faltan unos minutos "
+        "para pasar a la instancia oral o esperar que corrijan tu examen. Aprovechá este rato "
+        "para pensar sobre lo que circula en redes y pasillos acerca del conflicto universitario con datos y reflexiones."
     )
     
     st.info("⏱️ Duración estimada: 4 a 5 minutos. Elegí tu propio camino.")
     
-    if st.button("🚪 Entrar al pasillo", type="primary"):
+    if st.button("🚪 Entrar al desafío", type="primary"):
         ir_a("pregunta_inicial")
 
 # ---------------------------------------------------------
