@@ -73,9 +73,8 @@ elif st.session_state.paso == "pregunta_inicial":
     st.progress(15, text="Paso 1 de 6: La puerta del aula")
     st.header("En el aula o en el pasillo...")
     st.write(
-        "A veces la mesa se suspende por paro y a veces el equipo docente decide tomar el examen "
-        "igual, pero abre unos minutos antes para compartir una palabra sobre lo que está pasando "
-        "en la universidad pública y por qué no quedarse callados."
+        "Hoy estamos acá, rindiendo este examen en el contexto de un paro universitario en respuesta a la indiferencia del gobierno nacional frente al cumplimiento de la Ley de Financiamiento Universitario.
+Nosotras decidimos tomar el examen a pesar de eso, pero interrumpir esta instancia (aunque sea brevemente) porque no podemos quedarnos calladas."
     )
     
     st.subheader("¿Sabías que estamos en medio de un paro universitario?")
